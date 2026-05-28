@@ -12,3 +12,5 @@ let state1;//undefined
 console.log(typeof "Pakhi")
 console.log(typeof state)
 console.log(typeof state1)
+
+//pakhi
